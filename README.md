@@ -47,8 +47,10 @@ Personal information as a dictionary:
   credo: "Do unto others as you
           would have them do unto you."
   # Note: values can be complex data with nested arrays and dictionaries.
-  pets [ { name: fido, species: dog },
-         { name: tom, species: cat } ]
+  pets [ { name: fido
+           species: dog }
+         { name: tom
+           species: cat } ]
 }
 ```
 
