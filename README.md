@@ -39,7 +39,7 @@ Personal information as a dictionary:
 {
   hair: brown
   eyes: blue
-  height: 69
+  height: 68
   close friends: [ alice, bob ]
   state: New Mexico
   local address: 742 Evergreen Terrace, Springfield
@@ -47,8 +47,7 @@ Personal information as a dictionary:
   credo: "Do unto others as you
           would have them do unto you."
   # Note: values can be complex data with nested arrays and dictionaries.
-  pets [ { name: fido
-           species: dog }
+  pets [ { name: "fido", species: "dog" },
          { name: tom
            species: cat } ]
 }
@@ -276,5 +275,4 @@ editing |           ↓            | operations   |          | logic
   updated human   ←------- updated LWON data ←--↓-- updated app data
   readable data                          app-specific "put"
                                             translation
-
 ```
