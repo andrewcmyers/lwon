@@ -73,14 +73,14 @@ Although all the mandated syntax sticks to ASCII, LWON input is a
 sequence of Unicode characters, normally using UTF-8 encoding.
 
 * `{` introduces a dictionary, which is a sequence of key-value pairs,
-  where keys are typically strings. Keys may be repeated. Keys may
+  where keys are strings. Keys may be repeated. Keys may
   be separated from values by a colon (`:`). Key/value pairs may
   optionally be separated by commas, but note that commas are not a
   natural delimiter for short strings.
 
-* `[` introduces an array. Elements are delimited by commas. Elements
-  may be quoted to escape commas, with same rules as string
-  values. Arrays are multidimensional, as described below.
+* `[` introduces a multidimensional array. Elements are delimited by commas in
+  the first dimension and by newlines in higher dimensions. Elements may be
+  quoted to escape commas, with same rules as string values.
 
 * `"` introduces an (explicit, long) string value. The string extends
 until the closing unescaped `"`, and may contain multiple lines.
